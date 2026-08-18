@@ -1,0 +1,18 @@
+# Compiled executables
+device
+gateway
+ring-test
+telemetry-test
+
+# Object files
+*.o
+
+# Build directories
+build/
+
+# VS Code settings
+.vscode/
+
+# Temporary files
+*.tmp
+*.log
